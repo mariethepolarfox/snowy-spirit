@@ -42,6 +42,7 @@ object LightningUtil {
         )
 
         val bolt = EntityTypes.LIGHTNING_BOLT.create(mc.level!!, EntitySpawnReason.EVENT) ?: return
+        bolt.id = -1
         bolt.snapTo(Vec3.atBottomCenterOf(randomBlockPos))
         bolt.setVisualOnly(true)
         boltEntities.add(bolt)

@@ -53,7 +53,7 @@ class UnlabeledSliderWidget<T: Number>(
 
     private var isDragging = false
 
-    override fun /*? if <=1.21.11 {*//*renderWidget*//*? } else {*/extractWidgetRenderState/*? }*/(
+    override fun extractWidgetRenderState(
         graphics: GuiGraphicsExtractor,
         mouseX: Int,
         mouseY: Int,

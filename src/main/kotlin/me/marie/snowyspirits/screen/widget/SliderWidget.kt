@@ -75,7 +75,7 @@ class SliderWidget<T: Number>(
 
     private var cacheDirty = true
 
-    override fun /*? if <=1.21.11 {*//*renderWidget*//*? } else {*/extractWidgetRenderState/*? }*/(
+    override fun extractWidgetRenderState(
         graphics: GuiGraphicsExtractor,
         mouseX: Int,
         mouseY: Int,
@@ -145,7 +145,7 @@ class SliderWidget<T: Number>(
         }
 
         graphics
-            ./*? if <=1.21.11 {*//*drawString*//*? } else {*/text/*? }*/(
+            .text(
             mc.font,
             cachedStateString,
             stateStringPosX,
@@ -168,7 +168,8 @@ class SliderWidget<T: Number>(
         mouseButtonEvent: MouseButtonEvent,
         bl: Boolean
     ): Boolean {
-        if (mouseButtonEvent.button() == 0) {
+        val leftMouse = /*? if < 26.3 {*//*0*//*? } else {*/1/*? }*/
+        if (mouseButtonEvent.button() == leftMouse) {
             if (isOverStateString(mouseButtonEvent)) {
                 listening = true
                 cachedInput = state.get().toString()
