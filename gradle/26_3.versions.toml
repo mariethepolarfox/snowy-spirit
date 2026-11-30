@@ -2,13 +2,13 @@
 
 minecraft = "26.3"
 minecraft-range = "26.3"
-fabricApi = "0.161.0+26.3"
+fabricApi = "0.167.0+26.3"
 
 resourcefulConfig = "6.0.1"
 resourcefulConfigKt = "4.0.0-beta.1"
 
-modmenu = "21.0.0-beta.1"
-olympus = "1.9.5"
+modmenu = "21.0.2"
+olympus = "1.9.8"
 
 [libraries]
 

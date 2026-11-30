@@ -1,10 +1,10 @@
 [versions]
-kotlin-version = "2.4.20"
+kotlin-version = "2.4.21"
 
 # Minecraft
-fabricLoader = "0.19.5"
-fabricKt = "1.14.1+kotlin.2.4.20"
-loom = "1.17-SNAPSHOT"
+fabricLoader = "0.20.1"
+fabricKt = "1.14.2+kotlin.2.4.21"
+loom = "1.19-SNAPSHOT"
 
 kotlin-symbol-processor = "2.3.12"
 

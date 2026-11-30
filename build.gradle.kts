@@ -44,7 +44,7 @@ loom {
     runConfigs["client"].apply {
         generateRunConfig = true
         runDirectory = rootProject.file("run")
-        jvmArguments.add("-Dfabric.modsFolder=" + '"' + rootProject.projectDir.resolve("run/${stonecutter.current.version.replace(".", "")}Mods").absolutePath + '"')
+        jvmArguments.add("-Dfabric.modsFolder=" + rootProject.projectDir.resolve("run/${stonecutter.current.version.replace(".", "")}Mods").absolutePath)
         systemProperties.put("devauth.configDir", rootProject.file(".devauth").absolutePath)
     }
 }

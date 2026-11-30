@@ -7,8 +7,8 @@ fabricApi = "0.161.0+26.2"
 resourcefulConfig = "5.0.0"
 resourcefulConfigKt = "4.0.0-beta.1"
 
-modmenu = "20.0.2"
-olympus = "1.9.4"
+modmenu = "20.0.4"
+olympus = "1.9.5"
 
 [libraries]
 
